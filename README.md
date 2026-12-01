@@ -1,4 +1,4 @@
-Read-only mirror of `@arki/resilience` v0.3.3. Source and issues: arki-labs/arki. Docs: https://arki.dev/packages/resilience. Published 2026-11-23 with provenance https://www.npmjs.com/package/@arki/resilience/v/0.3.3#provenance.
+Read-only mirror of `@arki/resilience` v0.3.4. Source and issues: arki-labs/arki. Docs: https://arki.dev/packages/resilience. Published 2026-12-01 with provenance https://www.npmjs.com/package/@arki/resilience/v/0.3.4#provenance.
 
 # @arki/resilience
 
